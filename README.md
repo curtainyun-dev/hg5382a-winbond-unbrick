@@ -83,15 +83,15 @@ Press x to load BL31 + U-Boot FIP via XMODEM
 
 ### 1. 接 TTL
 
-焊盘在主板 **J9** 区域，靠近 `2R2` / `1R0` 两颗电感，板号 `7203352R1B/COMP`，丝印为 `PRXD` / `PTXD` / `GNDD`。
+焊盘在主板 **J9** 区域，靠近 `2R2` / `1R0` 两颗电感，板号 `7203352R1B/COMP`，丝印从左到右为 `rxd` / `txd` / `gnd`（部分批次标 `PRXD` / `PTXD` / `GNDD`）。
 
 ![TTL 接线示意](docs/ttl-wiring.svg)
 
 | 光猫焊盘 | 信号方向 | USB-TTL 模块 |
 |---|---|---|
-| `GNDD` | 地 | `GND` |
-| `PTXD` | 光猫 → 电脑 | `RXD` |
-| `PRXD` | 电脑 → 光猫 | `TXD` |
+| `gnd` | 地 | `GND` |
+| `txd` | 光猫 → 电脑 | `RXD` |
+| `rxd` | 电脑 → 光猫 | `TXD` |
 | — | 电源 | **不接**（VCC / 3V3 悬空） |
 
 **交叉接法，只接三根线**，串口参数 **115200 8N1**，电平 **3.3V**（不要选 5V）。
