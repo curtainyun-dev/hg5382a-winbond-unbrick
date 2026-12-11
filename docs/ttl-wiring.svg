@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="'Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+
+  <text x="450" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111">烽火 HG5382A · TTL 接线示意（3.3V 电平）</text>
+  <text x="450" y="64" text-anchor="middle" font-size="13" fill="#666">只接 3 根：GND、TX、RX。模块的 VCC / 3V3 不要接。</text>
+
+  <!-- 光猫主板 -->
+  <rect x="40" y="100" width="380" height="280" rx="12" fill="#1e6b3d" stroke="#0c3a1f" stroke-width="2"/>
+  <text x="230" y="132" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">HG5382A 主板（J9 区域）</text>
+
+  <!-- 5 个焊盘 -->
+  <circle cx="100" cy="250" r="17" fill="#d4a13a" stroke="#8a6520" stroke-width="2"/>
+  <circle cx="180" cy="250" r="17" fill="#d4a13a" stroke="#8a6520" stroke-width="2"/>
+  <circle cx="260" cy="250" r="17" fill="#d4a13a" stroke="#8a6520" stroke-width="2"/>
+  <circle cx="330" cy="250" r="17" fill="#a8894a" stroke="#7a6434" stroke-width="2"/>
+  <circle cx="385" cy="250" r="17" fill="#a8894a" stroke="#7a6434" stroke-width="2"/>
+
+  <text x="100" y="222" text-anchor="middle" fill="#ffe9a8" font-size="13" font-weight="bold">PRXD</text>
+  <text x="180" y="222" text-anchor="middle" fill="#ffe9a8" font-size="13" font-weight="bold">PTXD</text>
+  <text x="260" y="222" text-anchor="middle" fill="#ffe9a8" font-size="13" font-weight="bold">GNDD</text>
+  <text x="330" y="222" text-anchor="middle" fill="#c9d6c4" font-size="11">未用</text>
+  <text x="385" y="222" text-anchor="middle" fill="#c9d6c4" font-size="11">未用</text>
+
+  <text x="100" y="288" text-anchor="middle" fill="#d7e6d3" font-size="11">光猫 RX</text>
+  <text x="180" y="288" text-anchor="middle" fill="#d7e6d3" font-size="11">光猫 TX</text>
+  <text x="260" y="288" text-anchor="middle" fill="#d7e6d3" font-size="11">地</text>
+
+  <text x="230" y="352" text-anchor="middle" fill="#d7e6d3" font-size="12">相邻有 2R2 / 1R0 电感，板号 7203352R1B/COMP</text>
+
+  <!-- CH340 模块 -->
+  <rect x="560" y="100" width="300" height="280" rx="12" fill="#1b4f9c" stroke="#0d2f61" stroke-width="2"/>
+  <text x="710" y="132" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="bold">USB-TTL 模块（CH340）</text>
+
+  <!-- 引脚 -->
+  <circle cx="710" cy="180" r="13" fill="#8f8f8f" stroke="#5c5c5c" stroke-width="2"/>
+  <circle cx="710" cy="240" r="13" fill="#e0c34a" stroke="#8a7420" stroke-width="2"/>
+  <circle cx="710" cy="300" r="13" fill="#5fc27a" stroke="#2f7a44" stroke-width="2"/>
+  <circle cx="710" cy="360" r="13" fill="#2b2b2b" stroke="#000000" stroke-width="2"/>
+
+  <text x="738" y="185" fill="#e8e8e8" font-size="13">3V3 / VCC（不接）</text>
+  <text x="738" y="245" fill="#fff4c2" font-size="13" font-weight="bold">TXD</text>
+  <text x="738" y="305" fill="#d6f5de" font-size="13" font-weight="bold">RXD</text>
+  <text x="738" y="365" fill="#dddddd" font-size="13" font-weight="bold">GND</text>
+
+  <!-- 连线 -->
+  <path d="M100 250 C 300 320, 480 360, 697 360" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M180 250 C 380 230, 480 240, 697 240" fill="none" stroke="#2e9e4f" stroke-width="4"/>
+  <path d="M260 250 C 460 290, 500 300, 697 300" fill="none" stroke="#e08a1e" stroke-width="4"/>
+
+  <!-- 连线标注 -->
+  <text x="420" y="392" text-anchor="middle" font-size="12" fill="#111">黑：GNDD → GND</text>
+  <text x="430" y="214" text-anchor="middle" font-size="12" fill="#2e9e4f">绿：PTXD（光猫发）→ RXD</text>
+  <text x="450" y="322" text-anchor="middle" font-size="12" fill="#e08a1e">黄：PRXD（光猫收）→ TXD</text>
+
+  <!-- 底部参数 -->
+  <rect x="40" y="404" width="820" height="72" rx="10" fill="#f3f5f7" stroke="#d8dde3"/>
+  <text x="60" y="432" font-size="13" fill="#333">串口参数：115200 bps · 8 数据位 · 无校验 · 1 停止位 · 无流控（115200 8N1）</text>
+  <text x="60" y="458" font-size="13" fill="#333">电平：3.3V  TTL。模块跳线请选 3.3V；只接 GND / TX / RX 三根，不要接 5V 或 VCC。</text>
+</svg>
