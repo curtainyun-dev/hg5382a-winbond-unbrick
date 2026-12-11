@@ -1,7 +1,7 @@
 # 发到 Issue #21 的评论草稿
 
 > 目标页面：https://github.com/pbs05/uboot-an758x/issues/21
-> 建议中英双语，先中文后英文；贴之前把 `<你的仓库地址>` 替换掉。
+> 已发布版本（2026-12-11，仓库地址已替换，先英文后中文）。
 
 ---
 
@@ -28,7 +28,7 @@ After the rebuild the whole chip is 4bit and self-consistent, so the official re
 
 4. One detail for Windows users: the CH340 adapter drops off USB every time the router is power-cycled, so the serial tool must reopen the port automatically.
 
-I wrote up the full log + scripts (XMODEM boot, Web Recovery REST API wrapper) here: `<你的仓库地址>`
+I wrote up the full log + scripts (XMODEM boot, Web Recovery REST API wrapper) here: https://github.com/curtainyun-dev/hg5382a-winbond-unbrick
 
 Cold boot after the fix:
 
@@ -69,4 +69,4 @@ XMODEM 送原厂 FIP → U-Boot Web recovery
 
 4. Windows 用户注意：每次给光猫断电，CH340 都会从 USB 掉线，串口工具必须能自动重连。
 
-完整日志和脚本（XMODEM 引导、Web Recovery REST API 封装）在：`<你的仓库地址>`
+完整日志和脚本（XMODEM 引导、Web Recovery REST API 封装）在：https://github.com/curtainyun-dev/hg5382a-winbond-unbrick
